@@ -1,0 +1,1 @@
+python -m watchfiles --filter python "python bot.py" .
